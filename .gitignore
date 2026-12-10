@@ -1,0 +1,9 @@
+.env
+.env.local
+*.log
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+docker/*.log

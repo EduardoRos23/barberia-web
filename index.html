@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cortes clásicos, degradados y cuidado de barba en Querétaro. Conoce nuestros servicios y consulta cómo agendar.">
+  <meta name="theme-color" content="#171815">
+  <title>Estudio Barbero | Barbería en Querétaro</title>
+  <link rel="stylesheet" href="landing.css?v=2">
+</head>
+<body class="landing">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="inicio">
+    <div class="container site-header__top">
+      <a class="brand" href="#inicio" aria-label="Estudio Barbero, inicio">
+        <span class="brand__mark" aria-hidden="true">N.</span>
+        <span class="brand__text">ESTUDIO <strong>BARBERO</strong><small>QUERÉTARO · MÉXICO</small></span>
+      </a>
+      <a class="button button--small button--outline" href="#disponibilidad">Agendar una cita <span aria-hidden="true">↗</span></a>
+    </div>
+    <nav class="container site-nav" aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#productos">Productos</a>
+      <a href="#equipo">Barberos</a>
+      <a href="#disponibilidad">Disponibilidad</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__layout">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> BARBERÍA · QUERÉTARO</p>
+          <h1 id="hero-title">Un buen corte.<br><em>Una mejor versión.</em></h1>
+          <p class="hero__intro">Técnica, detalle y un espacio para hacer una pausa. Encuentra tu estilo con un equipo que cuida cada acabado.</p>
+          <div class="hero__actions">
+            <a class="button button--accent" href="#disponibilidad">Agenda tu cita <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#servicios">Explorar servicios <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero__note"><span class="hero__note-mark" aria-hidden="true">✳</span><span>Atención personalizada<br><strong>en cada visita</strong></span></div>
+        </div>
+        <div class="hero__visual">
+          <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=85" alt="Interior de una barbería con sillones de corte" fetchpriority="high">
+          <span class="hero__image-label">TRADICIÓN · ESTILO · DETALLE</span>
+          <span class="hero__image-index" aria-hidden="true">01 / 04</span>
+        </div>
+      </div>
+      <div class="hero__ticker" aria-hidden="true"><div class="container hero__ticker-inner"><span>CORTES CON CARÁCTER</span><span>✳</span><span>DETALLE EN CADA ACABADO</span><span>✳</span><span>QUERÉTARO, MÉXICO</span></div></div>
+    </section>
+
+    <section class="section services" id="servicios" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow eyebrow--dark">LO QUE HACEMOS</p><h2 id="services-title">El ritual <em>del buen corte</em></h2></div>
+          <p>Consulta los servicios, precios y duración publicados por la barbería.</p>
+        </div>
+        <div class="services-grid" data-services-grid aria-live="polite">
+          <p class="catalog-message" role="status">Cargando servicios…</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products" id="productos" aria-labelledby="products-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow eyebrow--dark">CUIDADO PERSONAL</p><h2 id="products-title">Detalles para <em>llevar</em></h2></div>
+          <p>Productos disponibles en la barbería para continuar tu rutina en casa.</p>
+        </div>
+        <div class="product-list" data-products-list aria-live="polite">
+          <p class="catalog-message" role="status">Cargando productos…</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="team section section--dark" id="equipo" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-heading section-heading--light">
+          <div><p class="eyebrow">MANOS EXPERTAS</p><h2 id="team-title">Conoce a <em>los barberos</em></h2></div>
+          <p>Un equipo listo para escuchar lo que buscas y cuidar cada detalle de tu estilo.</p>
+        </div>
+        <div class="team-grid" data-barbers-grid aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="availability section" id="disponibilidad" aria-labelledby="availability-title">
+      <div class="container availability__layout">
+        <div class="availability__copy">
+          <p class="eyebrow eyebrow--dark">TU PRÓXIMA VISITA</p>
+          <h2 id="availability-title">Tu lugar en la <em>agenda</em></h2>
+          <p>Reserva tu servicio con el barbero que prefieras y consulta tus próximas visitas desde tu cuenta.</p>
+          <a class="button button--dark" href="cliente-login.php">Reservar una cita <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="calendar-card" data-availability-calendar>
+          <div class="calendar-card__header">
+            <div><span class="calendar-card__kicker">AGENDA · PRÓXIMOS 30 DÍAS</span><h3 data-calendar-month>Disponibilidad</h3></div>
+            <div class="calendar-nav" aria-label="Cambiar mes">
+              <button type="button" data-calendar-prev aria-label="Mes anterior" disabled>‹</button>
+              <button type="button" data-calendar-next aria-label="Mes siguiente" disabled>›</button>
+            </div>
+          </div>
+          <p class="calendar-status" data-calendar-status role="status">Consultando horarios disponibles…</p>
+          <div class="availability-calendar" role="group" aria-label="Disponibilidad por día">
+            <div class="availability-calendar__weekdays" aria-hidden="true"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span></div>
+            <div class="availability-calendar__days" data-calendar-days></div>
+          </div>
+          <ul class="calendar-legend" aria-label="Leyenda de disponibilidad">
+            <li><span class="availability-dot availability-dot--open" aria-hidden="true"></span>Hay horarios</li>
+            <li><span class="availability-dot availability-dot--full" aria-hidden="true"></span>Sin cupo</li>
+            <li><span class="availability-dot availability-dot--closed" aria-hidden="true"></span>Sin atención</li>
+          </ul>
+          <p class="availability-note" data-calendar-note>La disponibilidad considera los horarios registrados y las citas confirmadas.</p>
+          <a class="button button--dark calendar-cta" href="cliente-login.php">Elige servicio y reserva <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow eyebrow--dark">EL ESTUDIO</p><h2 id="gallery-title">Un espacio para <em>hacerlo tuyo</em></h2></div>
+          <p>El ambiente, las herramientas y el tiempo para salir con un estilo que se sienta propio.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item--tall"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1100&q=80" alt="Sillones y estaciones de trabajo en una barbería" loading="lazy"><figcaption>01 <span>EL ESTUDIO</span></figcaption></figure>
+          <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=80" alt="Trabajo de precisión durante un corte" loading="lazy"><figcaption>02 <span>PRECISIÓN</span></figcaption></figure>
+          <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=80" alt="Herramientas de barbería listas para un servicio" loading="lazy"><figcaption>03 <span>EL DETALLE</span></figcaption></figure>
+          <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1622286346003-c0755ba6fc8e?auto=format&fit=crop&w=900&q=80" alt="Acabado de un corte en barbería" loading="lazy"><figcaption>04 <span>EL ACABADO</span></figcaption></figure>
+        </div>
+        <p class="placeholder-note">Fotografías de referencia externas; reemplázalas por imágenes propias del local y el equipo.</p>
+      </div>
+    </section>
+
+    <section class="contact section section--accent" id="contacto" aria-labelledby="contact-title">
+      <div class="container contact__layout">
+        <div><p class="eyebrow eyebrow--dark">HABLEMOS</p><h2 id="contact-title">Nos vemos <em>en la silla.</em></h2><p class="contact__intro">¿Tienes una duda o quieres consultar disponibilidad? Contáctanos mientras se habilita el sistema de citas.</p></div>
+        <div class="contact-card">
+          <div class="contact-card__item"><span>LLÁMANOS</span><a href="tel:+524421234567">442 123 4567 <span aria-hidden="true">↗</span></a></div>
+          <div class="contact-card__item"><span>ESCRÍBENOS</span><a href="mailto:barberpro@gmail.com">barberpro@gmail.com <span aria-hidden="true">↗</span></a></div>
+          <div class="contact-card__item"><span>ENCUÉNTRANOS</span><p>Querétaro, Qro.</p></div>
+          <p class="contact-card__note">Datos de contacto tomados del boceto; confirma o reemplaza antes de publicar.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner"><a class="brand brand--footer" href="#inicio"><span class="brand__mark" aria-hidden="true">N.</span><span class="brand__text">ESTUDIO <strong>BARBERO</strong><small>QUERÉTARO · MÉXICO</small></span></a><p>© 2026 Estudio Barbero. <span>Nombre provisional · todos los derechos reservados.</span></p><a class="back-top" href="#inicio">Volver arriba ↑</a></div>
+  </footer>
+  <script src="catalogo-publico.js?v=2" defer></script>
+  <script src="disponibilidad-publica.js?v=2" defer></script>
+</body>
+</html>

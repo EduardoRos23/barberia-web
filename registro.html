@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Crea tu cuenta para reservar y administrar tus citas en Estudio Barbero.">
+  <meta name="theme-color" content="#171815">
+  <title>Crear cuenta | Estudio Barbero</title>
+  <link rel="stylesheet" href="landing.css">
+  <link rel="stylesheet" href="registro.css">
+</head>
+<body class="landing">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container site-header__top">
+      <a class="brand" href="index.html" aria-label="Estudio Barbero, inicio">
+        <span class="brand__mark" aria-hidden="true">N.</span>
+        <span class="brand__text">ESTUDIO <strong>BARBERO</strong><small>QUERÉTARO · MÉXICO</small></span>
+      </a>
+      <a class="button button--small button--outline" href="cliente-login.php">Iniciar sesión</a>
+    </div>
+    <nav class="container site-nav" aria-label="Navegación principal">
+      <a href="index.html#servicios">Servicios</a>
+      <a href="index.html#productos">Productos</a>
+      <a href="index.html#equipo">Barberos</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="contenido" class="register-main">
+    <div class="container">
+      <section class="register-layout" aria-labelledby="register-title">
+        <div class="register-copy">
+          <p class="eyebrow eyebrow--dark">TU CUENTA · TU AGENDA</p>
+          <h1 id="register-title">Tu próxima cita empieza aquí.</h1>
+          <p class="register-intro">Crea una cuenta para elegir servicio, barbero y horario. Después podrás consultar tus próximas visitas desde el mismo lugar.</p>
+          <div class="register-note">
+            <span class="register-note__mark" aria-hidden="true">✳</span>
+            <p><strong>Un buen corte comienza con tiempo.</strong><br>Completa tus datos y reserva cuando estés listo.</p>
+          </div>
+        </div>
+
+        <div class="register-panel">
+          <p class="eyebrow eyebrow--dark">REGISTRO DE CLIENTE</p>
+          <h2>Crear una cuenta</h2>
+          <p class="register-panel__intro">Los campos marcados son necesarios para continuar.</p>
+
+          <form id="formulario-registro" class="register-form" action="procesar_registro.php" method="POST">
+            <fieldset class="register-group">
+              <legend>Datos personales</legend>
+              <div class="register-grid">
+                <div class="campo register-field--wide">
+                  <label for="nombre">Nombre completo</label>
+                  <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="100" placeholder="Ej. Eduardo Pérez López" autocomplete="name">
+                  <span class="ayuda">Ingresa tu nombre y apellidos.</span>
+                </div>
+
+                <div class="campo">
+                  <label for="fecha_nacimiento">Fecha de nacimiento</label>
+                  <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required min="1930-01-01" autocomplete="bday">
+                  <span class="ayuda">Debes tener al menos 18 años.</span>
+                </div>
+
+                <div class="campo">
+                  <label for="telefono">Número telefónico</label>
+                  <input type="tel" id="telefono" name="telefono" required pattern="[0-9]{10}" maxlength="10" placeholder="10 dígitos" autocomplete="tel">
+                  <span class="ayuda">Escribe los 10 dígitos, sin espacios ni guiones.</span>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="register-group">
+              <legend>Credenciales de acceso</legend>
+              <div class="register-grid">
+                <div class="campo register-field--wide">
+                  <label for="correo">Correo electrónico</label>
+                  <input type="email" id="correo" name="correo" required maxlength="254" placeholder="ejemplo@dominio.com" autocomplete="email" aria-describedby="correo-ayuda correo-error">
+                  <span class="ayuda" id="correo-ayuda">Usaremos este correo para iniciar sesión.</span>
+                  <span class="mensaje-validacion" id="correo-error" aria-live="polite"></span>
+                </div>
+
+                <div class="campo register-field--wide">
+                  <label for="password">Contraseña</label>
+                  <div class="campo-password">
+                    <input type="password" id="password" name="password" required minlength="8" autocomplete="new-password" aria-describedby="password-ayuda password-error">
+                    <button class="boton-secundario" type="button" data-toggle-password="password" aria-pressed="false">Mostrar</button>
+                  </div>
+                  <div class="ayuda-password">
+                    <button class="boton-ayuda-password" id="alternar-ayuda-password" type="button" aria-expanded="true" aria-controls="password-guidance">Ocultar reglas de contraseña</button>
+                    <div id="password-guidance">
+                      <span class="ayuda" id="password-ayuda">Usa al menos 8 caracteres, una mayúscula, una minúscula, un número y un símbolo.</span>
+                      <ul class="lista-reglas-password" id="password-rules" aria-label="Reglas de seguridad de la contraseña"></ul>
+                    </div>
+                  </div>
+                  <span class="mensaje-validacion" id="password-error" aria-live="polite"></span>
+                </div>
+
+                <div class="campo register-field--wide">
+                  <label for="password_confirmacion">Confirmar contraseña</label>
+                  <div class="campo-password">
+                    <input type="password" id="password_confirmacion" name="password_confirmacion" required minlength="8" autocomplete="new-password" aria-describedby="confirmacion-ayuda confirmacion-error">
+                    <button class="boton-secundario" type="button" data-toggle-password="password_confirmacion" aria-pressed="false">Mostrar</button>
+                  </div>
+                  <span class="ayuda" id="confirmacion-ayuda">Repite la misma contraseña.</span>
+                  <span class="mensaje-validacion" id="confirmacion-error" aria-live="polite"></span>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="register-group register-terms">
+              <legend>Términos</legend>
+              <div class="campo campo-checkbox">
+                <input type="checkbox" id="terminos" name="terminos" required value="aceptado" aria-describedby="terminos-error">
+                <label for="terminos">Acepto los términos y condiciones</label>
+                <span class="mensaje-validacion" id="terminos-error" aria-live="polite"></span>
+              </div>
+            </fieldset>
+
+            <button class="button button--accent register-submit" type="submit">Crear cuenta</button>
+            <p class="register-login">¿Ya tienes una cuenta? <a href="cliente-login.php">Inicia sesión</a>.</p>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="brand brand--footer" href="index.html" aria-label="Estudio Barbero, inicio">
+        <span class="brand__mark" aria-hidden="true">N.</span>
+        <span class="brand__text">ESTUDIO <strong>BARBERO</strong><small>QUERÉTARO · MÉXICO</small></span>
+      </a>
+      <p>© 2026 Estudio Barbero. <span>Nombre provisional · todos los derechos reservados.</span></p>
+      <a class="back-top" href="#contenido">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script src="interactivo.js" defer></script>
+</body>
+</html>
