@@ -12,6 +12,10 @@ try {
         throw new Exception('No se pudo leer db_sistema_u4.sql');
     }
 
+    // Remover CREATE/USE DATABASE (usar la BD de la conexión: railway)
+    $sql = preg_replace('/^\s*CREATE\s+DATABASE\s+.*?;\s*/mi', '', $sql);
+    $sql = preg_replace('/^\s*USE\s+.*?;\s*/mi', '', $sql);
+
     // Ejecutar migración
     $pdo->exec($sql);
 
