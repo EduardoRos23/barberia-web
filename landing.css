@@ -176,7 +176,7 @@ body.landing {
 }
 
 .button--dark {
-  background: var(--dark);
+  background: var(--copper-light);
   color: var(--paper);
 }
 
@@ -197,7 +197,7 @@ body.landing {
 }
 
 .button--dark:hover {
-  background: #34352f;
+  background: #5c5546;
 }
 
 .site-nav {
