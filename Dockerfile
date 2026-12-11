@@ -9,6 +9,7 @@ RUN apk add --no-cache \
     && docker-php-ext-install pdo_mysql zip opcache
 
 COPY docker/nginx.conf /etc/nginx/nginx.conf
+COPY docker/php-fpm.d/zz-env.conf /usr/local/etc/php-fpm.d/zz-env.conf
 COPY docker/supervisord.conf /etc/supervisor/conf.d/supervisord.conf
 COPY docker/php.ini /usr/local/etc/php/conf.d/custom.ini
 
