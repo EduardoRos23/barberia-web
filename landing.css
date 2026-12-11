@@ -176,7 +176,7 @@ body.landing {
 }
 
 .button--dark {
-  background: var(--copper-light);
+  background: var(--dark);
   color: var(--paper);
 }
 
