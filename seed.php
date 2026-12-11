@@ -5,6 +5,8 @@ header('Content-Type: application/json; charset=utf-8');
 
 try {
     $pdo = Conexion::obtenerPDO();
+    $db = $pdo->query('SELECT DATABASE()')->fetchColumn();
+    error_log("Seed connecting to database: $db");;
 
     // Insertar servicios
     $servicios = [
@@ -93,6 +95,7 @@ try {
     echo json_encode([
         'success' => false,
         'error' => $e->getMessage(),
-        'trace' => $e->getTraceAsString()
+        'trace' => $e->getTraceAsString(),
+        'database' => $db ?? 'unknown'
     ], JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
 }
