@@ -4,7 +4,7 @@ require_once __DIR__ . '/Conexion.php';
 header('Content-Type: application/json');
 
 try {
-    $pdo = Conexion::obtenerConexion();
+    $pdo = Conexion::obtenerPDO();
 
     // Leer el archivo SQL
     $sql = file_get_contents(__DIR__ . '/db_sistema_u4.sql');
